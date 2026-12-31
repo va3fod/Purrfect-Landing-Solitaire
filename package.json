@@ -1,7 +1,7 @@
 {
   "name": "purrfect-landing-solitaire",
   "version": "1.0.0",
-  "description": "Purrfect Landing Solitaire — Klondike with a cat theme and an aviation theme. Made by Val, VA3FOD.",
+  "description": "Purrfect Landing Solitaire — Klondike with a cat theme and an aviation theme. Made by Val.",
   "directories": {
     "test": "tests"
   },
