@@ -47,4 +47,4 @@ All card art is drawn in code (SVG) and all sounds are made with WebAudio. The l
 
 If you enjoy it, you can send a tip by Interac e-Transfer to aschiuta@gmail.com. Tips are optional — the game stays free.
 
-Made by Val, VA3FOD
+Made by Val
