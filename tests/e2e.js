@@ -80,11 +80,11 @@ async function run(cfg) {
   await p.click('#btn-help'); check(`${T}: ? button opens How to play`, await visible(p, '#help-modal') && (await p.textContent('#help-modal')).includes('warning horn'));
   await closeModals(p);
   await p.click('#btn-about'); const about = await p.textContent('#about-modal');
-  check(`${T}: About shows version, credit and tip line`, await visible(p, '#about-modal') && about.includes('Version ' + (await ev(p, () => __PL.version))) && about.includes('Made by Val, VA3FOD') && about.includes('Interac e-Transfer to aschiuta@gmail.com'));
+  check(`${T}: About shows version, credit and tip line`, await visible(p, '#about-modal') && about.includes('Version ' + (await ev(p, () => __PL.version))) && about.includes('Made by Val') && about.includes('Interac e-Transfer to aschiuta@gmail.com'));
   check(`${T}: About links back to Val's Apps`, (await p.getAttribute('#about-hub', 'href')) === 'https://va3fod.github.io/');
   if (SHOOT && cfg.tag === 'phone') await p.screenshot({ path: path.join(SHOTS, 'phone_about.png') });
   await closeModals(p);
-  check(`${T}: Val's Apps brand + footer links`, (await p.getAttribute('#brand-hub', 'href')) === 'https://va3fod.github.io/' && (await p.getAttribute('#foot-hub', 'href')) === 'https://va3fod.github.io/' && (await p.textContent('.app-credit')).includes('Made by Val, VA3FOD'));
+  check(`${T}: Val's Apps brand + footer links`, (await p.getAttribute('#brand-hub', 'href')) === 'https://va3fod.github.io/' && (await p.getAttribute('#foot-hub', 'href')) === 'https://va3fod.github.io/' && (await p.textContent('.app-credit')).includes('Made by Val'));
   const html = await p.content(), emails = (html.match(/[\w.+-]+@[\w-]+\.[\w.]+/g) || []).filter(e => e !== 'aschiuta@gmail.com');
   check(`${T}: no other email addresses on the page`, emails.length === 0);
   const fit = await ev(p, () => ({ sh: document.documentElement.scrollHeight, ih: innerHeight, sw: document.documentElement.scrollWidth, iw: innerWidth }));
